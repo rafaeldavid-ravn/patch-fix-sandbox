@@ -1,0 +1,12 @@
+{
+  "name": "patch-fix-sandbox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sandbox for testing the /patch-fix skill (DQC-1611). Safe to delete.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cross-spawn": "^7.0.3"
+  }
+}
